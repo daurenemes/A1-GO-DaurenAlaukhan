@@ -11,7 +11,7 @@ Open this folder in a terminal with Go 1.26 or later. Read the assignment brief 
 
 Replace these prompts with your own answers in English.
 
-- Name: Dauren Alaukhan. Group: SE2591. Repository: https://github.com/daurenemes/A1-GO-DaurenAlaukhan.
+- Name: Dauren Alaukhan. Group: SE-2519. Repository: https://github.com/daurenemes/A1-GO-DaurenAlaukhan.
 - Run the program with go run .. Run the supplied checks with go test -v ./... .
 - The slice keeps books in arrival order so the program can print them consistently. The map provides direct lookup from an ID to a slice position.
 - The map lookup returns a separate ok boolean. This distinguishes an absent ID from a valid ID whose position is zero.
